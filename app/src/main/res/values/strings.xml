@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ExpenseNote-24</string>
+    <string name="title_main">บันทึกค่าใช้จ่ายประจำวัน</string>
+    <string name="subtitle_main">จดทุกบาทที่ใช้</string>
+    <string name="label_amount">ใส่จำนวนเงิน (เป็นบาท)</string>
+    <string name="hint_amount">เช่น 100 หรือ 10.25</string>
+    <string name="label_note">คำอธิบาย</string>
+    <string name="hint_note">เช่น ข้าวกลางวัน หรือ ค่าเดินทาง</string>
+    <string name="btn_clear">เคลียร์</string>
+    <string name="btn_add">เพิ่มรายการ</string>
+    <string name="label_last_item">รายการล่าสุด: -</string>
+    <string name="label_total">ยอดรวมวันนี้: 0.00 บาท</string>
+</resources>

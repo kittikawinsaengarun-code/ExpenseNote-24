@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Natural Minimal Palette (เขียว ขาว น้ำตาล เทา) -->
+    <color name="bg_nature">#F4F3EF</color>         <!-- พื้นหลังโทนสว่างธรรมชาติ (เทาครีม) -->
+    <color name="card_bg">#FFFFFF</color>           <!-- การ์ดสีขาวมินิมอล -->
+    <color name="input_bg">#F5F3ED</color>          <!-- ช่องกรอกข้อมูลโทนเทาครีมซอฟต์ -->
+
+    <color name="green_primary">#587B66</color>     <!-- เขียวธรรมชาติหลัก (ปุ่มเพิ่มรายการ) -->
+    <color name="green_dark">#3D5A45</color>        <!-- เขียวเข้ม (หัวข้อหลัก) -->
+
+    <color name="brown_text">#4A3E3D</color>        <!-- น้ำตาลเข้ม (ข้อความหัวข้ออธิบาย) -->
+    <color name="brown_btn_bg">#EFECE6</color>      <!-- ปุ่มเคลียร์โทนน้ำตาลอ่อนมินิมอล -->
+    <color name="brown_btn_text">#6E5D4F</color>    <!-- ตัวอักษรปุ่มเคลียร์ -->
+
+    <color name="gray_text">#78726A</color>         <!-- ข้อความย่อยโทนเทา -->
+    <color name="gray_hint">#A09A91</color>         <!-- สีคำใบ้ (Hint) -->
+    <color name="gray_divider">#E2DDD5</color>      <!-- เส้นคั่นสีเทาอุ่น -->
+</resources>
