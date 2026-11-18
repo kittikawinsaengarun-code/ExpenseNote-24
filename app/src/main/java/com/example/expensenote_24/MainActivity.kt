@@ -54,7 +54,7 @@ class MainActivity : AppCompatActivity() {
                 return@setOnClickListener
             }
             total += amount
-
+            //ประกาศตัวแปร
             val showNote = if (noteText.isNotEmpty()) noteText else "ไม่ระบุ"
 
             tvLastItem.text = "รายกาารล่าสุด: $showNote - %.2f บาท".format(amount)
